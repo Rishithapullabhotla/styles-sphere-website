@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StyleSphere</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-light shadow-sm">
+<div class="container">
+
+<a class="navbar-brand fw-bold">StyleSphere</a>
+
+<ul class="navbar-nav mx-auto">
+<li class="nav-item"><a class="nav-link">Shop</a></li>
+<li class="nav-item"><a class="nav-link">New Arrivals</a></li>
+<li class="nav-item"><a class="nav-link">Sale</a></li>
+</ul>
+
+<div class="d-flex gap-2">
+<input class="form-control form-control-sm" placeholder="Search products">
+<button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#loginModal">
+Login
+</button>
+<button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#signupModal">
+Sign Up
+</button>
+
+<button class="btn btn-dark btn-sm" style="width: 10vw;">Cart: 0</button>
+</div>
+
+</div>
+</nav>
+
+
+<!-- HERO -->
+<section class="hero">
+<div class="container">
+<div class="hero-box">
+<p class="badge bg-primary">New Collection 2024</p>
+
+<h1>Discover Your<br>Unique Style</h1>
+
+<p>
+Explore our diverse collection of premium fashion pieces
+designed for the modern lifestyle.
+</p>
+
+<button class="btn btn-primary">Shop Now</button>
+<button class="btn btn-outline-light">New Arrivals</button>
+</div>
+</div>
+</section>
+
+
+
+<!-- SALE SECTION -->
+<section class="sale text-center py-5 mt-5">
+<div class="container">
+
+<h2 class="mb-4">Mega Sale</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="sale-card">
+<h3>50% OFF</h3>
+<p>On Summer Collection</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="sale-card">
+<h3>Buy 1 Get 1</h3>
+<p>Selected Items</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="sale-card">
+<h3>Flat 30% OFF</h3>
+<p>Accessories</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+
+<!-- PRODUCTS -->
+<section class="container py-5">
+
+<h2 class="text-center mb-5">Products</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+<div class="card product" >
+<img src="https://images.unsplash.com/photo-1602810319428-019690571b5b?auto=format&fit=crop&w=600&h=600&q=80">
+<div class="card-body text-center">
+<h6>Casual Shirt</h6>
+<p>$40</p>
+<button class="btn btn-dark btn-sm">View</button>
+<div class="d-flex flex-column text-center">
+<button class="btn btn-dark w-100 add-cart-btn mt-2 bg-success" data-bs-toggle="modal" data-bs-target="#cartModal">Add to Cart</button>
+
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card product" >
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&h=600&q=80">
+<div class="card-body text-center">
+<h6>Shoes</h6>
+<p>$80</p>
+<button class="btn  btn-dark btn-sm ">View</button>
+<div class="d-flex flex-column text-center">
+<button class="btn btn-dark w-100 add-cart-btn mt-2 bg-success" data-bs-toggle="modal" data-bs-target="#cartModal">Add to Cart</button>
+
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card product" ">
+<img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=600&h=600&q=80
+">
+<div class="card-body text-center">
+<h6>Bag</h6>
+<p>$60</p>
+<button class="btn btn-dark btn-sm">View</button>
+<div class="d-flex flex-column text-center">
+<button class="btn btn-dark w-100 add-cart-btn mt-2 bg-success" data-bs-toggle="modal" data-bs-target="#cartModal">Add to Cart</button>
+
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-md-3" ">
+<div class="card product">
+<img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&h=600&q=80
+">
+<div class="card-body text-center">
+<h6>Jacket</h6>
+<p>$95</p>
+<button class="btn btn-dark btn-sm">View</button>
+<div class="d-flex flex-column text-center">
+<button class="btn btn-dark w-100 add-cart-btn mt-2  bg-success" data-bs-toggle="modal" data-bs-target="#cartModal">Add to Cart</button>
+
+</div>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+
+
+<!-- FOOTER -->
+<footer class="footer text-center">
+<div class="container">
+
+<h4 class="mb-3">StyleSphere</h4>
+
+<p>Premium fashion for modern lifestyle</p>
+
+<div class="links">
+<a href="#">Shop</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+
+</div>
+<!-- LOGIN MODAL -->
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Login</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <input type="email" class="form-control mb-3" placeholder="Email">
+
+        <input type="password" class="form-control mb-3" placeholder="Password">
+
+        <button class="btn btn-dark w-100">Login</button>
+
+        <p class="text-center mt-3">
+          Don't have account? <a href="#">Signup</a>
+        </p>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="cartModal">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content text-center p-4">
+
+<h4>Added to Cart 🛒</h4>
+<p>Your item has been added successfully.</p>
+
+<button class="btn btn-dark w-100" data-bs-dismiss="modal">
+Continue Shopping
+</button>
+
+</div>
+</div>
+</div>
+<div class="modal fade" id="signupModal">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content p-4">
+
+<h4 class="text-center mb-3">Create Account</h4>
+
+<input class="form-control mb-2" placeholder="Full Name">
+<input class="form-control mb-2" placeholder="Email">
+<input class="form-control mb-3" type="password" placeholder="Password">
+
+<button class="btn btn-dark w-100">Sign Up</button>
+
+<p class="text-center mt-3">
+Already have account?
+<a href="#" data-bs-toggle="modal" data-bs-target="#loginModal" data-bs-dismiss="modal">
+Login
+</a>
+</p>
+
+</div>
+</div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+

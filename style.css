@@ -1,0 +1,107 @@
+body{
+font-family:Segoe UI;
+background:#f8f9fa;
+}
+
+/* HERO */
+.hero{
+background:url("https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=1600") center/cover no-repeat;
+height:520px;
+display:flex;
+align-items:center;
+color:white;
+}
+
+.hero-box{
+background:rgba(0,0,0,0.55);
+padding:40px;
+max-width:500px;
+border-radius:10px;
+}
+
+.hero h1{
+font-size:48px;
+font-weight:bold;
+}
+
+
+/* SALE */
+.sale{
+background:url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200") center/cover no-repeat;
+color:white;
+border-bottom-left-radius: 20px;
+border-bottom-right-radius: 20px;
+border-top-left-radius: 20px;
+border-top-right-radius: 20px;
+}
+
+.sale-card{
+background:rgba(0,0,0,0.75);
+padding:40px;
+border-radius:12px;
+transition:.3s;
+}
+
+.sale-card:hover{
+transform:translateY(-8px);
+}
+
+
+/* PRODUCTS */
+.product{
+border:none;
+border-radius:12px;
+overflow:hidden;
+transition:.3s;
+height: 70vh;
+}
+
+.product:hover{
+transform:scale(1.05);
+box-shadow:0 12px 30px rgba(0,0,0,.2);
+}
+
+
+/* FOOTER */
+.footer{
+background:#111;
+color:white;
+padding:40px 0;
+}
+
+.footer .links a{
+color:#ddd;
+margin:0 10px;
+text-decoration:none;
+}
+
+.footer .links a:hover{
+color:white;
+}
+
+.copy{
+margin-top:15px;
+font-size:14px;
+color:#aaa;
+}
+
+.modal-content{
+border-radius:16px;
+}
+ .btn-1{
+  width:200px;
+  height: 300px;
+ }
+.add-cart-btn{
+background:#000;
+color:#fff;
+border:none;
+padding:10px;
+border-radius:6px;
+width:100%;
+transition:.3s;
+}
+
+.add-cart-btn:hover{
+background:#333;
+}
